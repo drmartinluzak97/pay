@@ -7,7 +7,7 @@ Jednoduchá statická stránka na donate (Buy Me a Coffee, Stripe, PayPal).
 V `index.html` nahraď:
 
 - `https://buymeacoffee.com/USERNAME`
-- `https://buy.stripe.com/PAYMENT_LINK_ID` (Stripe Dashboard → Payment Links → „Let customers choose what to pay“)
+- `https://buy.stripe.com/fZu00k2hW7rG3Iz6Xz7bW03` (Stripe Dashboard → Payment Links → „Let customers choose what to pay“)
 - `https://paypal.me/USERNAME`
 
 ## Nedohľadateľnosť
