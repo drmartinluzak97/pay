@@ -4,10 +4,10 @@ Jednoduchá statická stránka na donate (Stripe, PayPal).
 
 ## Úprava odkazov
 
-V `index.html` nahraď:
+Odkazy v `index.html`:
 
 - `https://buy.stripe.com/fZu00k2hW7rG3Iz6Xz7bW03` (Stripe Dashboard → Payment Links → „Let customers choose what to pay“)
-- `https://paypal.me/USERNAME`
+- `https://www.paypal.biz/lmartinl`
 
 ## Nedohľadateľnosť
 
